@@ -1,0 +1,131 @@
+.cart {
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.cart h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.empty-message {
+  text-align: center;
+  font-size: 20px;
+  color: #777;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  display: flex;
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cart-item-image {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+  margin-right: 20px;
+}
+
+.cart-item-details {
+  flex: 1;
+  min-width: 200px;
+}
+
+.cart-item-details h4 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.cart-buttons {
+  margin: 10px 0;
+}
+
+.cart-buttons button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  margin-right: 10px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cart-buttons button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.cart-total {
+  font-size: 24px;
+  margin-top: 20px;
+  text-align: right;
+}
+
+.cart-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.checkout-button,
+.clear-button {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.checkout-button {
+  background-color: #28a745;
+  color: white;
+}
+
+.checkout-button:hover {
+  background-color: #218838;
+}
+
+.clear-button {
+  background-color: #dc3545;
+  color: white;
+}
+
+.clear-button:hover {
+  background-color: #c82333;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item-image {
+    margin-bottom: 10px;
+  }
+
+  .cart-total,
+  .cart-actions {
+    text-align: center;
+    justify-content: center;
+  }
+}
